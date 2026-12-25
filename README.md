@@ -4,11 +4,7 @@
 
 ### Retail Demand Forecasting Dashboard
 
-![Demand Forecasting](screenshots/dashboard.png)
-
-### Actual vs Predicted Sales
-
-![Forecast Results](screenshots/forecast.png)
+![Demand Forecasting](reports/figures/14_retail_demand_overview.png)
 
 **Python | Time series | Statistical forecasting | Machine learning**
 
