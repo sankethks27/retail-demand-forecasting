@@ -1,0 +1,9 @@
+scope,horizon_week,observations,coverage
+aggregate,1,7,0.8571428571
+aggregate,2,7,0.5714285714
+aggregate,3,7,0.7142857143
+aggregate,4,7,0.7142857143
+sku,1,140,0.6857142857
+sku,2,140,0.7
+sku,3,140,0.7857142857
+sku,4,140,0.7571428571

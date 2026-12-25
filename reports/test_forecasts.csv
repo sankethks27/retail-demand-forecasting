@@ -1,0 +1,1177 @@
+scope,stage,fold,model,origin,date,horizon,stock_code,actual,forecast,mase_scale
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-11,1,UK_ALL,23990,25225.25153,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-12,2,UK_ALL,0,0,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-13,3,UK_ALL,17751,15645.72503,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-14,4,UK_ALL,44232,22526.28704,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-15,5,UK_ALL,24894,24923.86674,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-16,6,UK_ALL,26808,24050.63661,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-17,7,UK_ALL,23174,23596.22156,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-18,8,UK_ALL,20554,19482.58449,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-19,9,UK_ALL,0,0,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-20,10,UK_ALL,17867,16397.38908,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-21,11,UK_ALL,23605,19248.19941,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-22,12,UK_ALL,30428,21352.25964,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-23,13,UK_ALL,29615,22065.12499,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-24,14,UK_ALL,22261,23365.2608,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-25,15,UK_ALL,17432,20950.3687,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-26,16,UK_ALL,0,0,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-27,17,UK_ALL,10926,15335.43727,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-28,18,UK_ALL,26926,20932.45528,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-29,19,UK_ALL,27195,22420.74868,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-11-30,20,UK_ALL,22840,21999.35502,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-01,21,UK_ALL,25518,24065.26124,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-02,22,UK_ALL,26124,24147.37734,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-03,23,UK_ALL,0,0,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-04,24,UK_ALL,10830,18216.2581,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-05,25,UK_ALL,42020,25980.99885,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-06,26,UK_ALL,28548,28810.70241,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-07,27,UK_ALL,29855,27532.34596,5444.348506
+aggregate,test,5,Random forest autoregression,2011-11-10,2011-12-08,28,UK_ALL,32970,28518.11357,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,UK_ALL,23990,32932,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,UK_ALL,0,0,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,UK_ALL,17751,18331,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,UK_ALL,44232,29583,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,UK_ALL,24894,25063,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,UK_ALL,26808,35901,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,UK_ALL,23174,27945,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,UK_ALL,20554,32932,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,UK_ALL,0,0,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,UK_ALL,17867,18331,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,UK_ALL,23605,29583,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,UK_ALL,30428,25063,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,UK_ALL,29615,35901,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,UK_ALL,22261,27945,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,UK_ALL,17432,32932,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,UK_ALL,0,0,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,UK_ALL,10926,18331,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,UK_ALL,26926,29583,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,UK_ALL,27195,25063,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,UK_ALL,22840,35901,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,UK_ALL,25518,27945,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,UK_ALL,26124,32932,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,UK_ALL,0,0,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,UK_ALL,10830,18331,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,UK_ALL,42020,29583,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,UK_ALL,28548,25063,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,UK_ALL,29855,35901,5444.348506
+aggregate,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,UK_ALL,32970,27945,5444.348506
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,15036,14,21.97530583,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,15036,24,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,15036,0,30.68521847,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,15036,30,32.98668235,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,15036,61,59.42062999,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,15036,1,56.31564426,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,15036,12,21.51213542,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,15036,24,30.3488523,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,15036,2,32.68433734,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,15036,84,59.14886513,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,15036,113,56.07136656,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,15036,14,21.29256476,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,15036,84,30.18939448,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,15036,2,32.5410076,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,15036,2,59.02003222,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,15036,1,55.95556423,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,15036,54,21.18847505,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,15036,0,0,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,15036,5,30.11380188,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,15036,0,32.47306067,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,15036,0,58.95895766,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,15036,8,55.90066695,82.56187767
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,17003,0,122.7055481,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,17003,0,62.06994986,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,17003,64,104.8444159,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,17003,190,83.3123783,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,17003,0,125.5829797,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,17003,87,142.4714978,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,17003,0,117.8591087,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,17003,2,122.7066415,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,17003,0,62.0710296,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,17003,36,104.8454821,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,17003,108,83.31343119,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,17003,130,125.5840194,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,17003,4,142.4725246,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,17003,51,117.8601225,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,17003,37,122.7076427,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,17003,0,62.07201825,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,17003,144,104.8464584,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,17003,0,83.31439525,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,17003,38,125.5849714,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,17003,72,142.4734646,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,17003,14,117.8610509,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,17003,1,122.7085594,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,17003,0,62.07292348,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,17003,5,104.8473523,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,17003,17,83.31527796,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,17003,114,125.5858431,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,17003,70,142.4743254,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,17003,4,117.8619009,171.9900427
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,21212,38,58.41729977,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,21212,0,0,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,21212,63,38.23204886,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,21212,164,59.40639635,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,21212,62,114.7500978,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,21212,17,102.4858262,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,21212,12,100.7280379,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,21212,85,58.41729977,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,21212,0,0,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,21212,58,38.23204886,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,21212,52,59.40639635,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,21212,75,114.7500978,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,21212,82,102.4858262,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,21212,1,100.7280379,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,21212,45,58.41729977,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,21212,0,0,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,21212,15,38.23204886,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,21212,36,59.40639635,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,21212,52,114.7500978,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,21212,217,102.4858262,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,21212,5,100.7280379,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,21212,92,58.41729977,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,21212,0,0,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,21212,24,38.23204886,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,21212,18,59.40639635,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,21212,66,114.7500978,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,21212,50,102.4858262,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,21212,51,100.7280379,106.3015647
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,21213,41,38.19292797,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,21213,0,0,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,21213,14,36.99076909,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,21213,27,42.10990499,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,21213,10,72.28013927,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,21213,15,52.54273236,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,21213,50,42.37455438,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,21213,32,38.19326554,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,21213,0,0,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,21213,29,36.99109874,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,21213,26,42.11023074,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,21213,6,72.28046117,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,21213,28,52.54305046,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,21213,0,42.37486872,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,21213,0,38.19357617,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,21213,0,0,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,21213,4,36.99140207,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,21213,2,42.11053049,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,21213,27,72.28075738,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,21213,121,52.54334317,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,21213,24,42.37515797,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,21213,6,38.193862,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,21213,0,0,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,21213,6,36.99168119,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,21213,50,42.11080632,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,21213,3,72.28102994,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,21213,48,52.54361252,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,21213,3,42.37542413,67.90469417
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,21232,15,21.68025548,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,21232,0,0,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,21232,18,12.06880692,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,21232,84,26.97154727,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,21232,565,41.25592844,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,21232,14,42.96053745,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,21232,42,44.81059241,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,21232,2,21.68025548,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,21232,0,0,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,21232,26,12.06880692,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,21232,27,26.97154727,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,21232,7,41.25592844,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,21232,94,42.96053745,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,21232,2,44.81059241,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,21232,34,21.68025548,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,21232,0,0,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,21232,1,12.06880692,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,21232,13,26.97154727,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,21232,64,41.25592844,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,21232,32,42.96053745,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,21232,239,44.81059241,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,21232,31,21.68025548,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,21232,0,0,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,21232,0,12.06880692,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,21232,75,26.97154727,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,21232,3,41.25592844,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,21232,94,42.96053745,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,21232,30,44.81059241,47.13940256
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,21977,34,45.47096393,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,21977,0,0,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,21977,38,34.27591782,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,21977,6,85.46443784,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,21977,29,102.0498524,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,21977,3,97.00201703,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,21977,6,78.9445125,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,21977,73,45.47096393,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,21977,0,0,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,21977,10,34.27591782,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,21977,197,85.46443784,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,21977,49,102.0498524,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,21977,77,97.00201703,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,21977,26,78.9445125,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,21977,5,45.47096393,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,21977,0,0,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,21977,11,34.27591782,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,21977,29,85.46443784,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,21977,58,102.0498524,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,21977,124,97.00201703,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,21977,13,78.9445125,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,21977,6,45.47096393,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,21977,0,0,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,21977,9,34.27591782,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,21977,57,85.46443784,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,21977,2,102.0498524,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,21977,55,97.00201703,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,21977,66,78.9445125,84.48506401
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,21982,20,35.5946216,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,21982,0,31.3080447,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,21982,13,36.0573871,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,21982,8,40.69921162,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,21982,17,85.75864781,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,21982,15,40.56156848,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,21982,42,45.50963766,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,21982,70,35.5946216,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,21982,0,31.3080447,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,21982,14,36.0573871,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,21982,3,40.69921162,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,21982,3,85.75864781,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,21982,32,40.56156848,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,21982,16,45.50963766,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,21982,41,35.5946216,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,21982,0,31.3080447,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,21982,2,36.0573871,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,21982,9,40.69921162,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,21982,6,85.75864781,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,21982,1,40.56156848,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,21982,6,45.50963767,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,21982,5,35.5946216,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,21982,0,31.3080447,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,21982,0,36.05738711,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,21982,33,40.69921162,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,21982,6,85.75864781,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,21982,0,40.56156848,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,21982,42,45.50963767,77.71123755
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,22178,34,67.09284784,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,22178,0,18.51754702,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,22178,6,57.5606959,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,22178,49,87.38487149,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,22178,39,85.44232809,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,22178,97,86.51453734,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,22178,214,90.26233065,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,22178,2,67.13321974,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,22178,0,18.55771705,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,22178,48,57.60066508,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,22178,210,87.42464082,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,22178,32,85.48189858,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,22178,11,86.55390998,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,22178,48,90.30150643,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,22178,12,67.17219964,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,22178,0,18.59650205,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,22178,30,57.63925615,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,22178,247,87.46303894,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,22178,86,85.52010471,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,22178,88,86.59192507,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,22178,158,90.33933145,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,22178,26,67.20983553,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,22178,0,18.63394976,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,22178,150,57.67651663,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,22178,377,87.50011312,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,22178,74,85.55699351,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,22178,78,86.62862943,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,22178,109,90.37585229,62.6401138
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,22197,160,398.6379078,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,22197,0,139.3522898,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,22197,114,185.3602836,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,22197,1767,271.3046123,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,22197,224,245.5639434,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,22197,352,286.6918731,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,22197,123,275.5936128,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,22197,449,398.6379078,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,22197,0,139.3522898,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,22197,206,185.3602836,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,22197,349,271.3046123,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,22197,1162,245.5639434,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,22197,397,286.6918731,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,22197,558,275.5936128,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,22197,342,398.6379078,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,22197,0,139.3522898,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,22197,47,185.3602836,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,22197,236,271.3046123,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,22197,796,245.5639434,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,22197,370,286.6918731,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,22197,279,275.5936128,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,22197,1369,398.6379078,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,22197,0,139.3522898,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,22197,113,185.3602836,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,22197,410,271.3046123,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,22197,337,245.5639434,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,22197,272,286.6918731,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,22197,3111,275.5936128,129.0938834
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,22616,1,73.68656533,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,22616,0,19.149531,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,22616,48,54.52658434,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,22616,214,56.59763472,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,22616,888,92.3865754,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,22616,80,63.94095767,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,22616,11,122.2662114,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,22616,12,73.75994453,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,22616,0,19.2225433,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,22616,2,54.59923158,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,22616,14,56.66991872,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,22616,5,92.45849799,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,22616,12,64.01252064,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,22616,0,122.3374165,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,22616,32,73.83079366,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,22616,0,19.29303818,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,22616,2,54.66937399,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,22616,88,56.73971042,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,22616,439,92.52794072,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,22616,51,64.08161616,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,22616,22,122.4061666,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,22616,36,73.89919996,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,22616,0,19.36110245,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,22616,0,54.73709793,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,22616,507,56.80709574,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,22616,3,92.59498912,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,22616,51,64.14832932,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,22616,3,122.4725462,81.30156472
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,71459,28,27.25003998,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,71459,0,0,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,71459,0,13.64482761,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,71459,8,19.38384473,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,71459,12,43.84746631,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,71459,24,45.02655215,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,71459,12,40.2896973,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,71459,4,27.25017569,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,71459,0,0,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,71459,300,13.64495936,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,71459,12,19.38397455,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,71459,4,43.84759421,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,71459,8,45.02667817,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,71459,36,40.28982147,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,71459,0,27.25029803,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,71459,0,0,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,71459,0,13.64507813,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,71459,12,19.38409157,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,71459,108,43.84770952,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,71459,0,45.02679178,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,71459,4,40.28993341,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,71459,0,27.25040832,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,71459,0,0,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,71459,0,13.6451852,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,71459,12,19.38419707,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,71459,56,43.84781347,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,71459,12,45.02689421,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,71459,8,40.29003433,54.12944523
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84077,202,129.888526,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84077,0,25.52701648,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84077,144,80.17172442,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84077,52,136.3259484,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84077,101,204.106437,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84077,293,135.5741279,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84077,144,274.7129532,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84077,148,129.8992402,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84077,0,25.53767705,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84077,96,80.18233169,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84077,348,136.3365026,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84077,97,204.1169384,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84077,257,135.5845769,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84077,19,274.7233499,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84077,50,129.9095849,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84077,0,25.54797005,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84077,96,80.19257323,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84077,58,136.3466929,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84077,96,204.1270778,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84077,241,135.5946656,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84077,198,274.7333882,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84077,96,129.9195729,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84077,0,25.55790816,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84077,0,80.20246164,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84077,205,136.3565319,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84077,243,204.1368676,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84077,192,135.6044064,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84077,336,274.7430803,195.0697013
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84568,30,79.57551411,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84568,0,1.868655633,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84568,0,65.61838139,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84568,4,17.03683698,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84568,4,28.04683021,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84568,6,67.64159484,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84568,17,78.49845295,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84568,0,79.57552108,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84568,0,1.868662481,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84568,288,65.61838811,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84568,15,17.03684359,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84568,22,28.04683669,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84568,0,67.64160121,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84568,317,78.4984592,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84568,8,79.57552722,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84568,0,1.868668508,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84568,0,65.61839403,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84568,1,17.0368494,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84568,44,28.0468424,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84568,288,67.64160681,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84568,10,78.4984647,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84568,11,79.57553262,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84568,0,1.86867381,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84568,0,65.61839923,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84568,38,17.03685451,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84568,0,28.04684742,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84568,0,67.64161174,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84568,56,78.49846954,86.23186344
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84755,168,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84755,0,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84755,16,13.98481279,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84755,72,19.38087505,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84755,24,33.66213999,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84755,20,25.30431069,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84755,16,58.74274003,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84755,16,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84755,0,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84755,4,12.4678913,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84755,0,17.89952013,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84755,40,32.21551772,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84755,256,23.89160672,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84755,48,57.36315908,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84755,4,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84755,0,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84755,0,11.18309212,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84755,16,16.64484505,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84755,0,30.99026044,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84755,4,22.69507749,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84755,20,56.19468433,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84755,0,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84755,0,0,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84755,0,10.09489545,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84755,72,15.58216283,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84755,16,29.95249445,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84755,16,21.68164352,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84755,36,55.20501189,58.23470839
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84879,100,146.1806024,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84879,0,57.84812231,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84879,48,123.0811459,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84879,303,144.1735536,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84879,107,191.4930793,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84879,137,175.0038694,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84879,78,259.0230251,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84879,368,146.1806024,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84879,0,57.84812231,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84879,109,123.0811459,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84879,190,144.1735536,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84879,132,191.4930793,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84879,80,175.0038694,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84879,275,259.0230251,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84879,272,146.1806024,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84879,0,57.84812231,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84879,8,123.0811459,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84879,56,144.1735536,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84879,127,191.4930793,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84879,112,175.0038694,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84879,88,259.0230251,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84879,504,146.1806024,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84879,0,57.84812231,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84879,66,123.0811459,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84879,133,144.1735536,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84879,240,191.4930793,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84879,256,175.0038694,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84879,11,259.0230251,108.0981508
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84946,155,92.82637024,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84946,0,49.8526495,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84946,199,79.48017307,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84946,314,109.4424502,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84946,47,118.4916079,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84946,184,104.4089407,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84946,37,121.8288419,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84946,137,92.82637024,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84946,0,49.8526495,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84946,96,79.48017307,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84946,170,109.4424502,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84946,41,118.4916079,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84946,149,104.4089407,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84946,137,121.8288419,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84946,20,92.82637024,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84946,0,49.8526495,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84946,24,79.48017307,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84946,88,109.4424502,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84946,85,118.4916079,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84946,94,104.4089407,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84946,77,121.8288419,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84946,105,92.82637024,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84946,0,49.8526495,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84946,40,79.48017307,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84946,165,109.4424502,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84946,171,118.4916079,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84946,42,104.4089407,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84946,50,121.8288419,49.15789474
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,84991,4,33.6915152,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,84991,0,0,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,84991,36,30.69327307,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,84991,31,32.86520944,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,84991,201,65.27363486,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,84991,7,61.95775998,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,84991,10,48.84610781,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,84991,26,33.66587459,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,84991,0,0,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,84991,8,30.67447671,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,84991,159,32.8491161,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,84991,50,65.25985582,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,84991,103,61.94596244,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,84991,14,48.83600681,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,84991,0,33.65722616,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,84991,0,0,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,84991,10,30.66813682,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,84991,1,32.84368791,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,84991,37,65.25520823,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,84991,26,61.9419832,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,84991,0,48.83259981,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,84991,27,33.6543091,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,84991,0,0,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,84991,21,30.66599841,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,84991,34,32.84185702,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,84991,3,65.25364063,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,84991,7,61.94064103,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,84991,20,48.83145065,66.85064011
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,85099B,28,170.7460847,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,85099B,0,44.31841037,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,85099B,48,95.71859933,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,85099B,640,183.9306962,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,85099B,380,215.8541244,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,85099B,296,200.8380095,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,85099B,97,228.7097846,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,85099B,62,170.7460847,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,85099B,0,44.31841037,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,85099B,87,95.71859933,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,85099B,147,183.9306962,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,85099B,122,215.8541244,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,85099B,146,200.8380095,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,85099B,229,228.7097846,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,85099B,55,170.7460847,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,85099B,0,44.31841037,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,85099B,28,95.71859933,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,85099B,42,183.9306962,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,85099B,164,215.8541244,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,85099B,189,200.8380095,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,85099B,129,228.7097846,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,85099B,483,170.7460847,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,85099B,0,44.31841037,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,85099B,2,95.71859933,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,85099B,66,183.9306962,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,85099B,135,215.8541244,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,85099B,89,200.8380095,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,85099B,106,228.7097846,124.8449502
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,85099F,2,54.31087693,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,85099F,0,3.124051432,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,85099F,2,29.13291434,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,85099F,100,58.11628209,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,85099F,1,62.91086354,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,85099F,39,64.42816639,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,85099F,32,86.34205711,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,85099F,22,54.31092456,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,85099F,0,3.124098318,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,85099F,2,29.13296049,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,85099F,3,58.11632752,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,85099F,11,62.91090827,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,85099F,2,64.42821041,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,85099F,22,86.34210045,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,85099F,10,54.31096722,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,85099F,0,3.124140311,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,85099F,4,29.13300183,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,85099F,12,58.11636821,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,85099F,34,62.91094832,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,85099F,125,64.42824984,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,85099F,42,86.34213926,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,85099F,211,54.31100543,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,85099F,0,3.12417792,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,85099F,2,29.13303885,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,85099F,1,58.11640465,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,85099F,6,62.91098419,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,85099F,20,64.42828515,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,85099F,12,86.34217402,66.26173542
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-11,1,85123A,128,68.01981674,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-12,2,85123A,0,0,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-13,3,85123A,67,64.11975865,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-14,4,85123A,374,99.98410677,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-15,5,85123A,349,126.3290002,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-16,6,85123A,160,69.12747845,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-17,7,85123A,90,190.5449862,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-18,8,85123A,103,68.01990551,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-19,9,85123A,0,0,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-20,10,85123A,96,64.11983317,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-21,11,85123A,36,99.98417506,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-22,12,85123A,87,126.3290628,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-23,13,85123A,91,69.12753578,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-24,14,85123A,111,190.5450387,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-25,15,85123A,225,68.01995364,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-26,16,85123A,0,0,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-27,17,85123A,8,64.11987358,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-28,18,85123A,133,99.98421208,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-29,19,85123A,117,126.3290967,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-11-30,20,85123A,239,69.12756686,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-01,21,85123A,41,190.5450672,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-02,22,85123A,117,68.01997974,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-03,23,85123A,0,0,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-04,24,85123A,8,64.11989549,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-05,25,85123A,249,99.98423216,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-06,26,85123A,21,126.3291151,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-07,27,85123A,177,69.12758372,110.0042674
+sku,test,5,ETS damped trend + weekly season,2011-11-10,2011-12-08,28,85123A,115,190.5450827,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,15036,14,2,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,15036,24,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,15036,30,9,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,15036,61,48,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,15036,1,12,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,15036,12,2,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,15036,24,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,15036,2,9,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,15036,84,48,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,15036,113,12,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,15036,14,2,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,15036,84,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,15036,2,9,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,15036,2,48,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,15036,1,12,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,15036,54,2,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,15036,0,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,15036,5,0,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,15036,0,9,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,15036,0,48,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,15036,8,12,82.56187767
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,17003,0,27,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,17003,64,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,17003,190,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,17003,87,9,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,17003,0,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,17003,2,27,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,17003,36,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,17003,108,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,17003,130,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,17003,4,9,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,17003,51,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,17003,37,27,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,17003,144,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,17003,38,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,17003,72,9,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,17003,14,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,17003,1,27,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,17003,0,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,17003,5,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,17003,17,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,17003,114,0,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,17003,70,9,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,17003,4,36,171.9900427
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,21212,38,56,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,21212,0,0,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,21212,63,50,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,21212,164,77,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,21212,62,66,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,21212,17,4,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,21212,12,78,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,21212,85,56,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,21212,0,0,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,21212,58,50,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,21212,52,77,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,21212,75,66,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,21212,82,4,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,21212,1,78,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,21212,45,56,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,21212,0,0,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,21212,15,50,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,21212,36,77,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,21212,52,66,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,21212,217,4,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,21212,5,78,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,21212,92,56,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,21212,0,0,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,21212,24,50,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,21212,18,77,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,21212,66,66,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,21212,50,4,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,21212,51,78,106.3015647
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,21213,41,69,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,21213,0,0,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,21213,14,26,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,21213,27,24,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,21213,10,6,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,21213,15,25,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,21213,50,1,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,21213,32,69,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,21213,0,0,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,21213,29,26,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,21213,26,24,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,21213,6,6,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,21213,28,25,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,21213,0,1,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,21213,0,69,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,21213,0,0,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,21213,4,26,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,21213,2,24,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,21213,27,6,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,21213,121,25,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,21213,24,1,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,21213,6,69,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,21213,0,0,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,21213,6,26,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,21213,50,24,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,21213,3,6,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,21213,48,25,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,21213,3,1,67.90469417
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,21232,15,41,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,21232,0,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,21232,18,13,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,21232,84,17,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,21232,565,28,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,21232,14,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,21232,42,57,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,21232,2,41,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,21232,0,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,21232,26,13,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,21232,27,17,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,21232,7,28,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,21232,94,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,21232,2,57,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,21232,34,41,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,21232,0,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,21232,1,13,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,21232,13,17,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,21232,64,28,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,21232,32,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,21232,239,57,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,21232,31,41,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,21232,0,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,21232,0,13,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,21232,75,17,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,21232,3,28,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,21232,94,0,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,21232,30,57,47.13940256
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,21977,34,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,21977,0,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,21977,38,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,21977,6,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,21977,29,28,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,21977,3,25,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,21977,6,26,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,21977,73,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,21977,0,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,21977,10,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,21977,197,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,21977,49,28,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,21977,77,25,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,21977,26,26,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,21977,5,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,21977,0,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,21977,11,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,21977,29,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,21977,58,28,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,21977,124,25,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,21977,13,26,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,21977,6,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,21977,0,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,21977,9,0,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,21977,57,2,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,21977,2,28,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,21977,55,25,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,21977,66,26,84.48506401
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,21982,20,36,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,21982,0,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,21982,13,8,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,21982,8,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,21982,17,10,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,21982,15,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,21982,42,28,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,21982,70,36,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,21982,0,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,21982,14,8,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,21982,3,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,21982,3,10,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,21982,32,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,21982,16,28,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,21982,41,36,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,21982,0,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,21982,2,8,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,21982,9,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,21982,6,10,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,21982,1,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,21982,6,28,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,21982,5,36,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,21982,0,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,21982,0,8,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,21982,33,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,21982,6,10,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,21982,0,0,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,21982,42,28,77.71123755
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,22178,34,102,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,22178,0,0,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,22178,6,23,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,22178,49,8,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,22178,39,50,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,22178,97,4,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,22178,214,90,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,22178,2,102,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,22178,0,0,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,22178,48,23,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,22178,210,8,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,22178,32,50,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,22178,11,4,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,22178,48,90,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,22178,12,102,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,22178,0,0,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,22178,30,23,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,22178,247,8,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,22178,86,50,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,22178,88,4,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,22178,158,90,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,22178,26,102,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,22178,0,0,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,22178,150,23,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,22178,377,8,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,22178,74,50,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,22178,78,4,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,22178,109,90,62.6401138
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,22197,160,120,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,22197,0,0,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,22197,114,294,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,22197,1767,2012,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,22197,224,148,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,22197,352,1079,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,22197,123,315,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,22197,449,120,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,22197,0,0,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,22197,206,294,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,22197,349,2012,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,22197,1162,148,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,22197,397,1079,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,22197,558,315,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,22197,342,120,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,22197,0,0,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,22197,47,294,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,22197,236,2012,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,22197,796,148,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,22197,370,1079,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,22197,279,315,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,22197,1369,120,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,22197,0,0,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,22197,113,294,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,22197,410,2012,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,22197,337,148,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,22197,272,1079,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,22197,3111,315,129.0938834
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,22616,1,48,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,22616,0,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,22616,48,12,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,22616,214,138,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,22616,888,3,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,22616,80,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,22616,11,64,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,22616,12,48,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,22616,0,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,22616,2,12,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,22616,14,138,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,22616,5,3,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,22616,12,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,22616,0,64,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,22616,32,48,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,22616,0,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,22616,2,12,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,22616,88,138,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,22616,439,3,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,22616,51,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,22616,22,64,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,22616,36,48,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,22616,0,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,22616,0,12,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,22616,507,138,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,22616,3,3,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,22616,51,0,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,22616,3,64,81.30156472
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,71459,28,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,71459,0,0,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,71459,0,24,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,71459,8,96,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,71459,12,36,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,71459,24,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,71459,12,60,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,71459,4,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,71459,0,0,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,71459,300,24,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,71459,12,96,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,71459,4,36,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,71459,8,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,71459,36,60,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,71459,0,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,71459,0,0,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,71459,0,24,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,71459,12,96,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,71459,108,36,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,71459,0,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,71459,4,60,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,71459,0,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,71459,0,0,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,71459,0,24,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,71459,12,96,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,71459,56,36,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,71459,12,12,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,71459,8,60,54.12944523
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84077,202,288,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84077,0,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84077,144,96,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84077,52,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84077,101,384,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84077,293,144,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84077,144,245,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84077,148,288,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84077,0,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84077,96,96,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84077,348,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84077,97,384,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84077,257,144,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84077,19,245,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84077,50,288,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84077,0,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84077,96,96,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84077,58,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84077,96,384,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84077,241,144,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84077,198,245,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84077,96,288,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84077,0,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84077,0,96,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84077,205,0,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84077,243,384,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84077,192,144,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84077,336,245,195.0697013
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84568,30,12,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84568,4,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84568,4,8,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84568,6,5,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84568,17,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84568,0,12,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84568,288,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84568,15,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84568,22,8,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84568,0,5,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84568,317,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84568,8,12,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84568,1,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84568,44,8,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84568,288,5,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84568,10,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84568,11,12,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84568,0,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84568,38,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84568,0,8,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84568,0,5,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84568,56,0,86.23186344
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84755,168,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84755,0,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84755,16,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84755,72,32,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84755,24,40,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84755,20,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84755,16,52,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84755,16,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84755,0,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84755,4,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84755,0,32,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84755,40,40,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84755,256,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84755,48,52,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84755,4,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84755,0,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84755,0,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84755,16,32,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84755,0,40,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84755,4,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84755,20,52,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84755,0,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84755,0,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84755,0,8,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84755,72,32,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84755,16,40,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84755,16,0,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84755,36,52,58.23470839
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84879,100,80,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84879,0,0,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84879,48,136,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84879,303,24,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84879,107,56,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84879,137,1312,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84879,78,200,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84879,368,80,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84879,0,0,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84879,109,136,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84879,190,24,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84879,132,56,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84879,80,1312,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84879,275,200,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84879,272,80,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84879,0,0,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84879,8,136,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84879,56,24,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84879,127,56,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84879,112,1312,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84879,88,200,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84879,504,80,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84879,0,0,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84879,66,136,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84879,133,24,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84879,240,56,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84879,256,1312,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84879,11,200,108.0981508
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84946,155,60,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84946,0,0,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84946,199,36,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84946,314,258,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84946,47,112,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84946,184,194,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84946,37,125,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84946,137,60,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84946,0,0,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84946,96,36,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84946,170,258,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84946,41,112,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84946,149,194,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84946,137,125,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84946,20,60,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84946,0,0,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84946,24,36,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84946,88,258,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84946,85,112,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84946,94,194,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84946,77,125,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84946,105,60,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84946,0,0,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84946,40,36,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84946,165,258,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84946,171,112,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84946,42,194,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84946,50,125,49.15789474
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,84991,4,27,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,84991,0,0,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,84991,36,38,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,84991,31,25,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,84991,201,2,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,84991,7,73,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,84991,10,51,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,84991,26,27,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,84991,0,0,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,84991,8,38,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,84991,159,25,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,84991,50,2,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,84991,103,73,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,84991,14,51,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,84991,0,27,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,84991,0,0,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,84991,10,38,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,84991,1,25,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,84991,37,2,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,84991,26,73,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,84991,0,51,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,84991,27,27,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,84991,0,0,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,84991,21,38,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,84991,34,25,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,84991,3,2,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,84991,7,73,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,84991,20,51,66.85064011
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,85099B,28,58,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,85099B,0,0,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,85099B,48,110,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,85099B,640,146,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,85099B,380,149,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,85099B,296,725,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,85099B,97,1064,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,85099B,62,58,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,85099B,0,0,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,85099B,87,110,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,85099B,147,146,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,85099B,122,149,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,85099B,146,725,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,85099B,229,1064,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,85099B,55,58,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,85099B,0,0,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,85099B,28,110,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,85099B,42,146,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,85099B,164,149,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,85099B,189,725,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,85099B,129,1064,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,85099B,483,58,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,85099B,0,0,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,85099B,2,110,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,85099B,66,146,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,85099B,135,149,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,85099B,89,725,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,85099B,106,1064,124.8449502
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,85099F,2,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,85099F,0,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,85099F,2,23,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,85099F,100,35,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,85099F,1,13,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,85099F,39,246,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,85099F,32,3,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,85099F,22,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,85099F,0,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,85099F,2,23,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,85099F,3,35,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,85099F,11,13,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,85099F,2,246,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,85099F,22,3,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,85099F,10,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,85099F,0,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,85099F,4,23,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,85099F,12,35,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,85099F,34,13,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,85099F,125,246,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,85099F,42,3,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,85099F,211,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,85099F,0,0,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,85099F,2,23,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,85099F,1,35,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,85099F,6,13,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,85099F,20,246,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,85099F,12,3,66.26173542
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-11,1,85123A,128,81,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-12,2,85123A,0,0,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-13,3,85123A,67,74,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-14,4,85123A,374,34,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-15,5,85123A,349,111,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-16,6,85123A,160,113,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-17,7,85123A,90,71,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-18,8,85123A,103,81,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-19,9,85123A,0,0,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-20,10,85123A,96,74,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-21,11,85123A,36,34,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-22,12,85123A,87,111,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-23,13,85123A,91,113,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-24,14,85123A,111,71,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-25,15,85123A,225,81,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-26,16,85123A,0,0,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-27,17,85123A,8,74,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-28,18,85123A,133,34,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-29,19,85123A,117,111,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-11-30,20,85123A,239,113,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-01,21,85123A,41,71,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-02,22,85123A,117,81,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-03,23,85123A,0,0,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-04,24,85123A,8,74,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-05,25,85123A,249,34,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-06,26,85123A,21,111,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-07,27,85123A,177,113,110.0042674
+sku,test,5,Seasonal naive (7 days),2011-11-10,2011-12-08,28,85123A,115,71,110.0042674

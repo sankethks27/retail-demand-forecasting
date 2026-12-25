@@ -1,0 +1,76 @@
+{
+  "selection_rule": "Lowest pooled validation WAPE across four nonoverlapping expanding-window 28-day origins; alphabetical tie break; selection per scope. Test selected and predeclared weekly-seasonal naive only.",
+  "horizon_days": 28,
+  "aggregate_and_panel_scope": "Aggregate includes all in-scope UK merchandise; sku scope is the 20 training-selected products only. Independent forecasts, not reconciled.",
+  "accuracy_notes": "WAPE=sum absolute errors/sum actual units; MAE and RMSE daily units; MASE using per-series 7-day history differences; signed bias=sum(forecast-actual)/sum actual. Observed no-record days count as zero. No MAPE because zeros.",
+  "interval_notes": "Empirical q10/q90 additive residual by SKU/aggregate and horizon week, estimated from four fixed-origin validation forecasts (28 residuals per bucket). Clipped nonnegative. Nominal 80% marginal interval only; not a guarantee or summed interval. Forecast sums of lower/upper marginal bounds are descriptive, not joint interval.",
+  "scopes": {
+    "aggregate": {
+      "selected_model": "Random forest autoregression",
+      "validation_wape": 0.2813080062101881,
+      "test_selected": {
+        "observations": 28,
+        "actual_units": 606363.0,
+        "forecast_units": 536788.2293471054,
+        "mae": 3796.839460349615,
+        "rmse": 6216.649191769083,
+        "wape": 0.1753265039090268,
+        "bias": -0.1147411214947064,
+        "mase": 0.6973909653075145,
+        "smape": 0.15500096613102202
+      },
+      "test_baseline": {
+        "observations": 28,
+        "actual_units": 606363.0,
+        "forecast_units": 679020.0,
+        "mae": 5672.964285714285,
+        "rmse": 7330.333516579291,
+        "wape": 0.2619602449357893,
+        "bias": 0.11982426368363505,
+        "mase": 1.0419913932850469,
+        "smape": 0.21270615263876924
+      },
+      "validation_residual_80_interval_test_coverage": 0.7142857142857143,
+      "validation_residual_interval_mean_width": 12659.511642538522,
+      "future_28d_forecast_units": 522277.8202845048,
+      "future_28d_lower_sum": 356383.743667678,
+      "future_28d_upper_sum": 711196.8340326546
+    },
+    "sku": {
+      "selected_model": "ETS damped trend + weekly season",
+      "validation_wape": 1.0898071724993594,
+      "test_selected": {
+        "observations": 560,
+        "actual_units": 46149.0,
+        "forecast_units": 45051.60137135319,
+        "mae": 68.77239943421986,
+        "rmse": 173.92820243286914,
+        "wape": 0.8345260717060635,
+        "bias": -0.02377946713139648,
+        "mase": 0.7430500516236236,
+        "smape": 0.9607822074382176
+      },
+      "test_baseline": {
+        "observations": 560,
+        "actual_units": 46149.0,
+        "forecast_units": 51676.0,
+        "mae": 95.25178571428572,
+        "rmse": 257.9125855512179,
+        "wape": 1.1558430301848361,
+        "bias": 0.11976424191206743,
+        "mase": 0.9617812945029125,
+        "smape": 0.9442400709340741
+      },
+      "validation_residual_80_interval_test_coverage": 0.7321428571428571,
+      "validation_residual_interval_mean_width": 128.58786225509888,
+      "future_28d_forecast_units": 51290.17970617338,
+      "future_28d_lower_sum": 17518.672155634562,
+      "future_28d_upper_sum": 88752.88967647913
+    }
+  },
+  "test_start": "2011-11-11",
+  "test_end": "2011-12-08",
+  "future_start": "2011-12-09",
+  "future_end": "2012-01-05",
+  "limitations": "Historical observed units sold, not latent demand; no inventory, stockouts, opening calendar, promotions or current conditions. 28-day future forecast begins after last complete observed day in 2011; not a forecast for today."
+}

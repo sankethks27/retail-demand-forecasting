@@ -1,0 +1,24 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "statsmodels": "0.14.6",
+    "patsy": "1.0.2",
+    "python-calamine": "0.11.0",
+    "jupyterlab": "Not installed in builder",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.18.0"
+  },
+  "notebook_execution": "Genuine IPython in-process execution; native JupyterLab launch on Windows not tested.",
+  "threads": "OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1",
+  "data_access": "Entire unchanged UCI original ZIP bundled; analysis ran offline."
+}

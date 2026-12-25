@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Archives
+*.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+Thumbs.db
+.DS_Store

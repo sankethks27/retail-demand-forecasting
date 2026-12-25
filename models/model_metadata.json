@@ -1,0 +1,37 @@
+{
+  "sklearn_version": "1.8.0",
+  "statsmodels_version": "0.14.6",
+  "numpy_version": "2.3.5",
+  "horizon": 28,
+  "models": {
+    "aggregate": {
+      "holdout": {
+        "artifact": "aggregate_holdout_forecaster.joblib",
+        "sha256": "0de246deee7fc8e11cc64dbfc114c90aab71fa4d032f8a53e5bb457b61b0573d",
+        "model": "Random forest autoregression",
+        "history_end": "2011-11-10"
+      },
+      "future": {
+        "artifact": "aggregate_future_forecaster.joblib",
+        "sha256": "df50744e69a2ecd7e3cff1e4a17772cfadbd5458275ade295d6801abfb1002cf",
+        "model": "Random forest autoregression",
+        "history_end": "2011-12-08"
+      }
+    },
+    "sku": {
+      "holdout": {
+        "artifact": "sku_holdout_forecaster.joblib",
+        "sha256": "8e292e7641569731e46c50e66280674f7e5b816427184288d13ede7c1a248f1b",
+        "model": "ETS damped trend + weekly season",
+        "history_end": "2011-11-10"
+      },
+      "future": {
+        "artifact": "sku_future_forecaster.joblib",
+        "sha256": "24f9bb62aa251183bb4b9ec74b54e8666efcc158de25da0e2cfac7fdf1fa0097",
+        "model": "ETS damped trend + weekly season",
+        "history_end": "2011-12-08"
+      }
+    }
+  },
+  "warning": "Historical fixed-origin forecasting of observed sales, not unconstrained demand, current sales or inventory. Load only trusted joblib."
+}

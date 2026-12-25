@@ -1,0 +1,15 @@
+source_sheet,disposition,rows
+Year 2009-2010,cancelled_invoice,8794
+Year 2009-2010,non_UK,39609
+Year 2009-2010,non_merchandise_code,1499
+Year 2009-2010,nonpositive_price,1559
+Year 2009-2010,nonpositive_quantity,2121
+Year 2009-2010,retained,471879
+Year 2010-2011,cancelled_invoice,7548
+Year 2010-2011,cross_sheet_repeat,22523
+Year 2010-2011,non_UK,45075
+Year 2010-2011,non_merchandise_code,1105
+Year 2010-2011,nonpositive_price,1050
+Year 2010-2011,nonpositive_quantity,1272
+Year 2010-2011,partial_final_date,1633
+Year 2010-2011,retained,461704

@@ -1,0 +1,13 @@
+{
+  "dataset": "Online Retail II",
+  "citation": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D",
+  "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "download_url": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_archive": "original/online_retail_ii.zip",
+  "source_member": "online_retail_II.xlsx",
+  "source_archive_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "changes": "Original archive unchanged. Matched repeated rows in overlapping worksheets, restricted UK sales and merchandise codes/positive quantities and prices, excluded terminal partial date, aggregated daily counts, made full calendar and selected 20 products using initial training only. No synthetic transactions. Zero-filled calendar cells mean no retained observed units, not verified demand or availability."
+}

@@ -1,0 +1,15 @@
+test_01_real_source_and_dispositions (test_project.RetailForecastTests.test_01_real_source_and_dispositions) ... ok
+test_02_daily_calendar_and_sums (test_project.RetailForecastTests.test_02_daily_calendar_and_sums) ... ok
+test_03_only_initial_training_used_for_sku_selection (test_project.RetailForecastTests.test_03_only_initial_training_used_for_sku_selection) ... ok
+test_04_forecast_cutoffs (test_project.RetailForecastTests.test_04_forecast_cutoffs) ... ok
+test_05_lag_features_have_no_future_target (test_project.RetailForecastTests.test_05_lag_features_have_no_future_target) ... ok
+test_06_validation_predictions_and_selection (test_project.RetailForecastTests.test_06_validation_predictions_and_selection) ... ok
+test_07_holdout_metrics_and_saved_models (test_project.RetailForecastTests.test_07_holdout_metrics_and_saved_models) ... ok
+test_08_intervals_validation_only (test_project.RetailForecastTests.test_08_intervals_validation_only) ... ok
+test_09_future_refit_saved_forecasts (test_project.RetailForecastTests.test_09_future_refit_saved_forecasts) ... ok
+test_10_notebook_and_report_integrity (test_project.RetailForecastTests.test_10_notebook_and_report_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.888s
+
+OK
