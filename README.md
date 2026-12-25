@@ -1,4 +1,15 @@
 # Phase 21 · Project 13 — Retail Demand Forecasting
+
+## Project Results
+
+### Retail Demand Forecasting Dashboard
+
+![Demand Forecasting](screenshots/dashboard.png)
+
+### Actual vs Predicted Sales
+
+![Forecast Results](screenshots/forecast.png)
+
 **Python | Time series | Statistical forecasting | Machine learning**
 
 ## Business problem
