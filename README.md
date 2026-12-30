@@ -91,3 +91,21 @@ Retail_Demand_Forecasting_Project_13/
 
 ## Limits and use
 This historical single-retailer example predicts recorded units, not underlying demand or real-time quantities. No stockouts, availability, opening information, promotions, lead times or current sales. Large wholesale orders can distort product series. Zero recorded sales does not prove zero demand. A product-level WAPE of 83% is substantial. Intervals are marginal empirical estimates with undercoverage; don't add their bounds to get total uncertainty. Do not use these historical outputs as inventory order recommendations. For production, use recent authorized data, availability/promotion inputs, dynamic backtesting, calibration and service level monitoring. Load only trusted joblib artifacts with pinned versions.
+
+## Live Application
+
+🚀 [Launch Retail Demand Forecasting Dashboard](https://sanketh-retail-demand-forecasting.streamlit.app/)
+
+## Application Features
+
+- Aggregate retail sales forecasting
+- Individual SKU forecasting
+- Interactive time-series visualization
+- Forecast uncertainty intervals
+- Downloadable forecast results
+- Historical model performance evaluation
+
+## Technology Stack
+
+Python | Pandas | NumPy | Scikit-learn |
+Statsmodels | Streamlit | Machine Learning
